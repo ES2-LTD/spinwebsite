@@ -52,6 +52,82 @@
           console.error('Error executing nav script:', e);
         }
       }
+
+      // Initialize mobile menu toggle
+      const menuBtn = navContainer.querySelector('#mobile-menu-button');
+      const menuPanel = navContainer.querySelector('#mobile-menu');
+      if (menuBtn && menuPanel) {
+        // Add transition styles for smooth animation
+        menuPanel.style.transition = 'max-height 0.3s ease-out, opacity 0.3s ease-out';
+        menuPanel.style.maxHeight = '0';
+        menuPanel.style.opacity = '0';
+        menuPanel.style.overflow = 'hidden';
+
+        menuBtn.addEventListener('click', () => {
+          const expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+          menuBtn.setAttribute('aria-expanded', String(!expanded));
+
+          if (!expanded) {
+            // Open menu
+            menuPanel.classList.remove('hidden');
+            menuPanel.style.maxHeight = menuPanel.scrollHeight + 'px';
+            menuPanel.style.opacity = '1';
+          } else {
+            // Close menu
+            menuPanel.style.maxHeight = '0';
+            menuPanel.style.opacity = '0';
+            setTimeout(() => menuPanel.classList.add('hidden'), 300);
+          }
+        });
+
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+          if (!menuPanel.contains(e.target) && !menuBtn.contains(e.target)) {
+            const expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+            if (expanded) {
+              menuBtn.setAttribute('aria-expanded', 'false');
+              menuPanel.style.maxHeight = '0';
+              menuPanel.style.opacity = '0';
+              setTimeout(() => menuPanel.classList.add('hidden'), 300);
+            }
+          }
+        });
+      }
+
+      // Initialize search toggle
+      const sInput = navContainer.querySelector('#search-input');
+      const sToggle = navContainer.querySelector('#search-toggle');
+      if (sInput && sToggle) {
+        function expandSearch() {
+          sInput.classList.remove('search-collapsed');
+          sInput.classList.add('search-expanded');
+          sToggle.setAttribute('aria-expanded', 'true');
+          sToggle.setAttribute('aria-label', 'Close search');
+          setTimeout(() => sInput.focus(), 150);
+        }
+        function collapseSearch() {
+          if (sInput.value.trim() !== '') return;
+          sInput.classList.remove('search-expanded');
+          sInput.classList.add('search-collapsed');
+          sToggle.setAttribute('aria-expanded', 'false');
+          sToggle.setAttribute('aria-label', 'Open search');
+        }
+        sToggle.addEventListener('click', (e) => {
+          e.preventDefault();
+          if (sInput.classList.contains('search-collapsed')) {
+            expandSearch();
+          } else {
+            collapseSearch();
+          }
+        });
+        sInput.addEventListener('blur', collapseSearch);
+        sInput.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            sInput.value = '';
+            sInput.blur();
+          }
+        });
+      }
     })
     .catch(error => {
       console.error('Error loading navigation:', error);
