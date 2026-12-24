@@ -81,13 +81,15 @@
             padding-left: 0 !important;
             padding-right: 0 !important;
             opacity: 0 !important;
+            pointer-events: none !important;
         }
         /* Expanded State for Search Input */
         .search-expanded {
-            width: 16rem !important; /* w-64 */
+            width: 14rem !important; /* w-56 */
             padding-left: 1rem !important; /* pl-4 */
             padding-right: 2.5rem !important; /* pr-10 (to make space for the icon) */
             opacity: 1 !important;
+            pointer-events: auto !important;
         }
         .icon-in-input {
             right: 0.25rem; 

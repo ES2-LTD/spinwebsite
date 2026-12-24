@@ -82,14 +82,14 @@
   <!-- Sticky Green Nav -->
   <header class="bg-custom-green sticky top-0 z-50 shadow">
     <!-- 3-column grid: [left spacer] [CENTERED NAV] [search/right] -->
-    <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-10 xl:px-16 h-14 relative flex items-center justify-end xl:grid"
+    <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-10 xl:px-16 h-14 relative flex items-center justify-between xl:grid"
          style="grid-template-columns: 1fr auto 1fr;">
 
       <!-- Left slot -->
       <div class="hidden xl:block"></div>
 
       <!-- CENTERED NAV (desktop) -->
-      <nav aria-label="Primary" class="hidden xl:flex justify-center items-center gap-4 2xl:gap-6 text-[0.85rem] 2xl:text-[0.95rem] font-semibold relative whitespace-nowrap">
+      <nav aria-label="Primary" class="hidden xl:flex justify-center items-center gap-4 2xl:gap-6 text-[0.85rem] 2xl:text-[0.95rem] font-semibold relative whitespace-nowrap flex-1">
         <a href="/" class="text-white/90 hover:text-white border-b-2 border-transparent hover:border-white px-1.5">Home</a>
         <a href="/about" class="text-white/90 hover:text-white border-b-2 border-transparent hover:border-white px-1.5">About us</a>
         <a href="/mandate" class="text-white/90 hover:text-white border-b-2 border-transparent hover:border-white px-1.5">Mandate</a>
@@ -103,8 +103,12 @@
         <a href="/contact" class="text-white/90 hover:text-white border-b-2 border-transparent hover:border-white px-1.5">Contact</a>
       </nav>
 
-      <!-- Right: SEARCH -->
-      <div class="hidden xl:flex justify-end items-center">
+      <!-- Right: Web App + SEARCH -->
+      <div class="hidden xl:flex justify-end items-center gap-3 flex-1">
+        <a href="https://web-staging-f6aa.up.railway.app/" target="_blank" rel="noopener noreferrer"
+           class="text-white text-sm font-semibold bg-[#aaff33] hover:bg-[#99ee22] text-gray-900 rounded-full px-4 py-1.5 transition focus:outline-none focus:ring-2 focus:ring-[#aaff33]">
+          Web App
+        </a>
         <div class="relative flex items-center">
           <input id="search-input" type="search" inputmode="search" aria-label="Search site" placeholder="Search..."
                  class="h-10 text-sm bg-white rounded-full text-gray-800 border border-gray-200 shadow-inner px-4 pr-10 transition-all duration-300 ease-in-out absolute right-0 search-collapsed" />
@@ -116,6 +120,18 @@
             </svg>
           </button>
         </div>
+      </div>
+
+      <!-- Mobile right section (Web App + Staff Login on mobile) -->
+      <div class="flex xl:hidden items-center gap-2">
+        <a href="https://web-staging-f6aa.up.railway.app/" target="_blank" rel="noopener noreferrer"
+           class="text-white text-xs font-semibold bg-[#aaff33] hover:bg-[#99ee22] text-gray-900 rounded-full px-3 py-1 transition focus:outline-none focus:ring-2 focus:ring-[#aaff33]">
+          Web App
+        </a>
+        <a href="https://spinproject.ng:2096/" target="_blank" rel="noopener noreferrer"
+           class="text-white text-xs font-semibold bg-white/15 hover:bg-white/25 border border-white/30 rounded-full px-3 py-1 transition focus:outline-none focus:ring-2 focus:ring-[#aaff33]">
+          Staff
+        </a>
       </div>
 
       <!-- Mobile hamburger -->
@@ -142,6 +158,9 @@
         <a href="/resources" class="block py-2 rounded focus:outline-none focus:ring-2 focus:ring-[#aaff33]">Resources</a>
         <a href="/grievance" class="block py-2 rounded focus:outline-none focus:ring-2 focus:ring-[#aaff33]">Grievance</a>
         <a href="/contact" class="block py-2 rounded focus:outline-none focus:ring-2 focus:ring-[#aaff33]">Contact</a>
+        <div class="border-t border-white/20 pt-2 mt-2">
+          <a href="https://web-staging-f6aa.up.railway.app/" target="_blank" rel="noopener noreferrer" class="block py-2 rounded font-semibold bg-[#aaff33] text-gray-900 focus:outline-none focus:ring-2 focus:ring-[#aaff33]">Web App</a>
+        </div>
       </div>
     </div>
   </header>
