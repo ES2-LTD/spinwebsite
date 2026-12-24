@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>REOI — Cadastral Mapping, Capacity Building &amp; WUA Strengthening | SPIN Project</title>
+  <base href="/" />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Inter font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/spin_logo.jpeg" />
+  <link rel="shortcut icon" href="images/spin_logo.jpeg" type="image/jpeg" />
+
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K6HTFD29WJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-K6HTFD29WJ');
+  </script>
+</head>
+<body class="antialiased font-sans text-gray-900 bg-white">
+
+  <!-- Skip link -->
+  <a href="#main" class="sr-only focus:not-sr-only absolute left-2 top-2 z-[999] rounded bg-white px-3 py-2 text-sm font-semibold shadow outline outline-2 outline-offset-2 outline-[#aaff33]">
+    Skip to main content
+  </a>
+
+  <!-- Top Info Bar -->
+  <div class="bg-white shadow-sm border-b border-gray-100">
+    <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-10 xl:px-16 py-2.5 flex items-center justify-between gap-4 text-sm">
+      <a href="/" class="flex items-center gap-3 rounded focus:outline-none focus:ring-2 focus:ring-[#aaff33]">
+        <img src="images/spin_logo.jpeg" alt="SPIN — Sustainable Power and Irrigation for Nigeria" class="h-14 w-auto" />
+        <span class="sr-only">Home</span>
+      </a>
+
+      <div class="flex items-center space-x-6 md:space-x-8 text-gray-700 text-xs sm:text-sm">
+        <div class="flex items-center space-x-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-custom-green" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          <div class="hidden sm:block">
+            <p class="text-xs text-gray-500">Call us</p>
+            <p class="font-semibold text-black">+2348034432501</p>
+          </div>
+        </div>
+        <div class="flex items-center space-x-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-custom-green" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.893-3.893 7.893 3.893a2 2 0 011.107 1.776v7.351a2 2 0 01-2 2H4a2 2 0 01-2-2v-7.351a2 2 0 011.107-1.776zM4 8l8 5 8-5"/></svg>
+          <div class="hidden sm:block">
+            <p class="text-xs text-gray-500">Send mail</p>
+            <p class="font-semibold text-black">info@spinproject.ng</p>
+          </div>
+        </div>
+        <div class="hidden lg:flex items-center space-x-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-custom-green" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L12 22l-5.657-5.343A8 8 0 1117.657 16.657zM12 13a3 3 0 100-6 3 3 0 000 6z"/></svg>
+          <div class="hidden sm:block">
+            <p class="text-xs text-gray-500">Find us at</p>
+            <p class="font-semibold text-black">Plot 1402, Abba Kyari Street, Off Adesoji <br> Aderemi Street, Apo-Abuja, FCT, Nigeria</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Green Nav -->
+  <header class="bg-custom-green sticky top-0 z-50 shadow">
+    <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-10 xl:px-16 h-14 relative flex items-center justify-end xl:grid"
+         style="grid-template-columns: 1fr auto 1fr;">
+      <div class="hidden xl:block"></div>
+      <nav aria-label="Primary"
+           class="hidden xl:flex justify-center items-center gap-4 2xl:gap-6 text-[0.85rem] 2xl:text-[0.95rem] font-semibold relative whitespace-nowrap">
+        <a href="/" class="text-white/90 hover:text-white border-b-2 border-transparent hover:border-white px-1.5">Home</a>
+        <a href="/about" class="text-white/90 hover:text-white border-b-2 border-transparent hover:border-white px-1.5">About us</a>
+        <a href="/mandate" class="text-white/90 hover:text-white border-b-2 border-transparent hover:border-white px-1.5">Mandate</a>
+        <a href="/advertisements" class="text-white border-b-2 border-white px-1.5">Advertisements</a>
+        <a href="/news" class="text-white/90 hover:text-white border-b-2 border-transparent hover:border-white px-1.5">News</a>
+        <a href="/participating-states" class="text-white/90 hover:text-white border-b-2 border-transparent hover:border-white px-1.5">Participating States</a>
+        <a href="/gallery" class="text-white/90 hover:text-white border-b-2 border-transparent hover:border-white px-1.5">Gallery</a>
+        <a href="/project" class="text-white/90 hover:text-white border-b-2 border-transparent hover:border-white px-1.5">Projects</a>
+        <a href="/resources" class="text-white/90 hover:text-white border-b-2 border-transparent hover:border-white px-1.5">Resources</a>
+        <a href="/grievance" class="text-white/90 hover:text-white border-b-2 border-transparent hover:border-white px-1.5">Grievance</a>
+        <a href="/contact" class="text-white/90 hover:text-white border-b-2 border-transparent hover:border-white px-1.5">Contact</a>
+      </nav>
+
+      <div class="hidden xl:flex justify-end items-center">
+        <div class="relative flex items-center">
+          <input id="search-input" type="search" inputmode="search" aria-label="Search site" placeholder="Search..."
+                 class="h-10 text-sm bg-white rounded-full text-gray-800 border border-gray-200 shadow-inner px-4 pr-10 transition-all duration-300 ease-in-out absolute right-0 search-collapsed" />
+          <button id="search-toggle"
+                  class="relative z-10 p-2 text-white hover:text-white/90 rounded-full focus:outline-none focus:ring-2 focus:ring-[#aaff33]"
+                  aria-expanded="false" aria-controls="search-input" aria-label="Open search">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 10-14 0 7 7 0 0014 0z"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <button id="mobile-menu-button"
+              class="xl:hidden text-white hover:text-white/90 p-2 rounded focus:outline-none focus:ring-2 focus:ring-[#aaff33]"
+              aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m0 6H4"/>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="xl:hidden hidden border-t border-white/20 bg-custom-green/95 backdrop-blur">
+      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-10 xl:px-16 py-3 space-y-1 text-white/95">
+        <a href="/" class="block py-2 rounded focus:outline-none focus:ring-2 focus:ring-[#aaff33]">Home</a>
+        <a href="/about" class="block py-2 rounded focus:outline-none focus:ring-2 focus:ring-[#aaff33]">About us</a>
+        <a href="/mandate" class="block py-2 rounded focus:outline-none focus:ring-2 focus:ring-[#aaff33]">Mandate</a>
+        <a href="/advertisements" class="block py-2 rounded focus:outline-none focus:ring-2 focus:ring-[#aaff33]">Advertisements</a>
+        <a href="/news" class="block py-2 rounded focus:outline-none focus:ring-2 focus:ring-[#aaff33]">News</a>
+        <a href="/participating-states" class="block py-2 rounded focus:outline-none focus:ring-2 focus:ring-[#aaff33]">Participating States</a>
+        <a href="/gallery" class="block py-2 rounded focus:outline-none focus:ring-2 focus:ring-[#aaff33]">Gallery</a>
+        <a href="/project" class="block py-2 rounded focus:outline-none focus:ring-2 focus:ring-[#aaff33]">Projects</a>
+        <a href="/resources" class="block py-2 rounded focus:outline-none focus:ring-2 focus:ring-[#aaff33]">Resources</a>
+        <a href="/grievance" class="block py-2 rounded focus:outline-none focus:ring-2 focus:ring-[#aaff33]">Grievance</a>
+        <a href="/contact" class="block py-2 rounded focus:outline-none focus:ring-2 focus:ring-[#aaff33]">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative w-full h-72 sm:h-80 flex items-center justify-center bg-cover bg-center"
+           style="background-image: url('images/solar2.jpg');">
+    <div class="absolute inset-0 bg-gradient-to-r from-green-950/95 via-green-900/85 to-green-800/75 mix-blend-multiply"></div>
+    <div class="relative z-10 max-w-5xl mx-auto px-6 text-center text-white">
+      <nav class="text-xs sm:text-sm mb-4 inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/20">
+        <a href="/" class="hover:underline">Home</a>
+        <span class="text-white/60">/</span>
+        <a href="/advertisements" class="hover:underline">Advertisements</a>
+        <span class="text-white/60">/</span>
+        <span class="text-[#aaff33] font-semibold">REOI — WUA Technical Assistance</span>
+      </nav>
+      <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight drop-shadow-sm leading-snug">
+        Request for Expressions of Interest (REOI)
+      </h1>
+      <p class="mt-2 text-sm sm:text-base text-gray-200 font-medium max-w-3xl mx-auto">
+        Cadastral Mapping, Capacity Building, Establishment and Strengthening of Water Users' Associations (WUA)
+      </p>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main id="main" class="bg-gray-50 py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <section class="grid gap-10 lg:grid-cols-3 lg:items-start">
+        <article class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8 lg:col-span-2 lg:p-10">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <span class="px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-white bg-custom-green rounded-full">
+              Consultancy Services (QCBS)
+            </span>
+            <span class="text-xs font-semibold text-gray-500">
+              Deadline: January 7, 2027 (2:00 PM)
+            </span>
+          </div>
+
+          <h2 class="text-2xl font-extrabold leading-tight text-gray-950 sm:text-3xl">
+            Engagement of a Consulting Firm for Cadastral Mapping, Capacity Building, Establishment &amp; Strengthening of Water Users' Associations (WUA)
+          </h2>
+          <p class="text-sm font-semibold text-custom-green mt-1">
+            Ref No: FMWR&amp;S/SPIN/QCBS/CS/2026/37 &bull; IDA Credit No: IDA 76370
+          </p>
+
+          <div class="mt-6 space-y-5 text-base leading-relaxed text-gray-700">
+            <p>
+              The Federal Government of Nigeria (FGN), through the Federal Ministry of Water Resources and Sanitation (FMWRS), has received financing from the World Bank toward the cost of implementing the Sustainable Power and Irrigation for Nigeria (SPIN) Project, and intends to apply part of the proceeds to finance the engagement of a Consulting Firm to provide Technical Assistance for the Cadastral Mapping, Capacity Building, Establishment and Strengthening of Water Users’ Associations (WUAs) on irrigation schemes under SPIN Model 1 and Model 2.
+            </p>
+            <p>
+              Under Sub-component 2.1 of the Project (Mobilization and Development of Water User Associations), the FGN seeks to establish functional WUAs in all intervention schemes and strengthen them institutionally to take over the operation, management and maintenance (OMM) of secondary and tertiary irrigation facilities, while Government continues to operate and maintain the primary facilities.
+            </p>
+
+            <h3 class="text-xl font-bold text-gray-900 pt-4">Purpose of the Assignment</h3>
+            <p>
+              The objective of the assignment is to support the establishment and institutional strengthening of WUAs with the capacity, systems and agreements needed to take over the OMM of secondary and tertiary infrastructure, deliver irrigation services equitably, and collect Irrigation Service Fees (ISF) to finance OMM, building on the model and lessons of the World Bank-supported Transforming Irrigation Management in Nigeria (TRIMING) Project.
+            </p>
+            <p>
+              A single consulting firm (“the Consultant”) will be engaged to develop and apply a harmonized national WUA formation and strengthening methodology, adapted at State level in line with applicable State laws. Services include: preparation of a WUA Development Plan; capability gap assessment and training programme development; developing SPIN WUA Toolkit leveraging on the TRIMING WUA Toolkit; preparation of the legal and institutional package; training of trainers and training rollout; establishment of a landholding and WUA membership register through participatory cadastral survey; establishment of irrigation planning, OMM and ISF systems; and a post-assignment action plan and handover strategy.
+            </p>
+
+            <div class="rounded-xl bg-gray-50 border border-gray-200 p-5 space-y-3">
+              <h4 class="font-bold text-gray-900 text-sm uppercase tracking-wider">Participating States Covered:</h4>
+              <ul class="space-y-2 text-sm text-gray-800">
+                <li class="flex items-start gap-2">
+                  <span class="font-bold text-custom-green shrink-0">&bull; Model 1 (Federal-owned schemes):</span>
+                  <span>Adamawa, Bauchi, Benue, Borno, Ebonyi, Ekiti, Enugu, Kogi, Kwara, Nasarawa and Plateau States.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="font-bold text-custom-green shrink-0">&bull; Model 2 (State-owned schemes):</span>
+                  <span>Cross River, Gombe, Jigawa, Kaduna, Kano, Katsina, Kebbi, Niger, Sokoto, Taraba, Yobe and Zamfara States.</span>
+                </li>
+              </ul>
+            </div>
+
+            <p class="text-sm bg-blue-50 text-blue-900 p-4 rounded-xl border border-blue-200">
+              <strong>Terms of Reference (TOR):</strong> The detailed TOR for the assignment can be accessed <a href="https://1drv.ms/w/c/bea66a6a0847ee73/IQAVGivvDfPjTbmz8nUAT0nxAbsUY5qawzwKYauzESX4Eow?e=OCSEBF" target="_blank" rel="noopener noreferrer" class="underline font-bold">via this link</a>.
+            </p>
+
+            <h3 class="text-xl font-bold text-gray-900 pt-4">Shortlisting Criteria</h3>
+            <div class="space-y-3 text-sm">
+              <div class="p-4 rounded-lg bg-gray-50 border border-gray-100">
+                <p class="font-bold text-gray-900">(i) Years of Experience:</p>
+                <p class="text-gray-700 mt-1">Minimum of fifteen (15) years of demonstrated experience in providing consultancy services in WUA development, participatory irrigation management, or institutional strengthening in the irrigation sector. Experience on projects financed by the World Bank or other development partners is an added advantage.</p>
+              </div>
+              <div class="p-4 rounded-lg bg-gray-50 border border-gray-100">
+                <p class="font-bold text-gray-900">(ii) Comparable Assignments:</p>
+                <p class="text-gray-700 mt-1">Experience in at least three (3) assignments of comparable scale and complexity within the past ten (10) years involving the establishment and/or strengthening of WUAs or similar farmer-based irrigation management organizations on public irrigation schemes.</p>
+              </div>
+              <div class="p-4 rounded-lg bg-gray-50 border border-gray-100">
+                <p class="font-bold text-gray-900">(iii) International Experience:</p>
+                <p class="text-gray-700 mt-1">Successfully carried out similar assignments in WUA development, participatory irrigation management or irrigation institutional strengthening in at least two (2) different countries.</p>
+              </div>
+              <div class="p-4 rounded-lg bg-gray-50 border border-gray-100">
+                <p class="font-bold text-gray-900">(iv) Managerial Capabilities &amp; Evidence:</p>
+                <p class="text-gray-700 mt-1">Capacity to mobilize and coordinate multidisciplinary teams of qualified experts working simultaneously across several States, supported by documentary evidence (Contract Award Letters, Job Completion Letters, etc.).</p>
+              </div>
+              <p class="text-xs text-gray-500 italic">NOTE: Key Experts will not be evaluated at the shortlisting stage.</p>
+            </div>
+
+            <h3 class="text-xl font-bold text-gray-900 pt-4">Selection &amp; Submission</h3>
+            <p>
+              Consultants will be selected in accordance with the <strong>Quality and Cost Based Selection (QCBS)</strong> method set out in the World Bank’s <em>Procurement Regulations for IPF Borrowers, 7th Edition (September 2025)</em>. The implementation period for this assignment shall be <strong>Thirty-Six (36) months</strong> from the date the contract becomes effective.
+            </p>
+            <p>
+              Expressions of interest must be delivered in written form to the address below (in person, by mail, or by e-mail) on or before <strong>2:00 p.m. on 7th January 2027</strong>.
+            </p>
+          </div>
+        </article>
+
+        <!-- SIDEBAR -->
+        <aside class="space-y-6 lg:sticky lg:top-20">
+          <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm space-y-5">
+            <h3 class="text-lg font-extrabold text-gray-900 border-b border-gray-100 pb-3">Procurement Summary</h3>
+
+            <dl class="space-y-3 text-sm">
+              <div>
+                <dt class="text-xs font-semibold uppercase tracking-wider text-gray-500">Reference No.</dt>
+                <dd class="font-bold text-gray-900 mt-0.5">FMWR&amp;S/SPIN/QCBS/CS/2026/37</dd>
+              </div>
+              <div>
+                <dt class="text-xs font-semibold uppercase tracking-wider text-gray-500">IDA Credit No.</dt>
+                <dd class="font-semibold text-gray-900 mt-0.5">IDA 76370</dd>
+              </div>
+              <div>
+                <dt class="text-xs font-semibold uppercase tracking-wider text-gray-500">Selection Method</dt>
+                <dd class="font-semibold text-gray-900 mt-0.5">Quality &amp; Cost Based Selection (QCBS)</dd>
+              </div>
+              <div>
+                <dt class="text-xs font-semibold uppercase tracking-wider text-gray-500">Implementation Period</dt>
+                <dd class="font-semibold text-gray-900 mt-0.5">36 Months</dd>
+              </div>
+              <div>
+                <dt class="text-xs font-semibold uppercase tracking-wider text-gray-500">Submission Deadline</dt>
+                <dd class="font-bold text-red-600 mt-0.5">7th January 2027, 2:00 PM</dd>
+              </div>
+            </dl>
+
+            <a href="docs/LATEST%20AMENDED%20REOI%20FOR%20TA%20WUA%20STEP.pdf" target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-custom-green px-4 py-3 text-sm font-bold text-white shadow hover:bg-green-800 transition">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              Download Official REOI (PDF)
+            </a>
+          </div>
+
+          <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm space-y-3 text-sm">
+            <h3 class="text-base font-extrabold text-gray-900">Submission &amp; Inquiries</h3>
+            <p class="text-gray-700 leading-relaxed">
+              <strong>Attn: National Project Coordinator</strong><br />
+              Federal Project Management Unit (FPMU)<br />
+              Sustainable Power and Irrigation for Nigeria (SPIN) Project<br />
+              Plot 1402, Abba Kyari Street, Off Adesoji Aderemi Street, Apo, Abuja, FCT, Nigeria
+            </p>
+            <p class="text-gray-700">
+              <strong>Tel:</strong> +2348034432501<br />
+              <strong>Email:</strong> <a href="mailto:info@spinproject.ng" class="text-custom-green underline">info@spinproject.ng</a>
+            </p>
+            <p class="text-xs text-gray-500">Office Hours: 9:00 a.m. to 4:00 p.m., Monday – Friday</p>
+          </div>
+        </aside>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-10 border-t border-gray-800">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400">
+      <p>&copy; 2026 Sustainable Power and Irrigation for Nigeria (SPIN) Project. All rights reserved.</p>
+      <a href="/advertisements" class="text-[#aaff33] hover:underline font-semibold">&larr; Back to All Advertisements</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('mobile-menu-button')?.addEventListener('click', () => {
+      const m = document.getElementById('mobile-menu');
+      if (m) m.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
